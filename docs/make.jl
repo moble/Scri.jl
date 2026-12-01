@@ -54,7 +54,7 @@ function recursively_list_pages(folder; path_prefix="")
         # this is the relative path according to our prefix, not @__DIR__, i.e., relative to `src`
         relpath = joinpath(path_prefix, file)
         # full path of the file
-        fullpath = joinpath(folder, relpath)
+        fullpath = joinpath(folder, file)
 
         if isdir(fullpath)
             # If this is a folder, enter the recursion case
