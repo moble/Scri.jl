@@ -1,6 +1,7 @@
 [deps]
 Documenter = "e30172f5-a6a5-5a46-863b-614d45cd2de4"
 DocumenterCitations = "daee34ce-89f3-4625-b898-19384cb65244"
+DocumenterCodeBlocks = "b6400b83-267f-4b55-9fd8-bffc853bdfd8"
 DocumenterInterLinks = "d12716ef-a0f6-4df4-a9f1-a5a34e75c656"
 LiveServer = "16fef848-5104-11e9-1b77-fb7a48bbb589"
 Quaternionic = "0756cd96-85bf-4b6f-a009-b5012ea7a443"
@@ -14,6 +15,7 @@ Scri = {path = ".."}
 [compat]
 Documenter = "1"
 DocumenterCitations = "1.4"
+DocumenterCodeBlocks = "1.5"
 DocumenterInterLinks = "1.1"
 LiveServer = "1.5"
 Revise = "3.18"

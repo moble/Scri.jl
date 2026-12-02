@@ -11,6 +11,7 @@ start = time()  # We'll display the total after everything has finished
 using Scri
 using Documenter
 using DocumenterCitations
+using DocumenterCodeBlocks
 using DocumenterInterLinks
 using Revise
 
@@ -33,6 +34,11 @@ links = InterLinks(
     "DoubleFloats" => "https://juliamath.github.io/DoubleFloats.jl/stable/",
     "Julia" => "https://docs.julialang.org/en/v1/",
 )
+
+# Highlight Julia code at build time, number the lines (continuing the count from block to
+# block on each page), and link identifiers in code to their docstrings, with hover
+# tooltips showing each target's signature and first sentence.
+codeblocks = CodeBlocks(; line_counter=:continue)
 
 # Add titles of sections and overrides page titles
 const titles = Dict(
@@ -111,7 +117,7 @@ makedocs(;
     ),
     remotes=notes_remotes,
     pages=[list_pages()..., notes_pages...],
-    plugins=[bibliography, links],
+    plugins=[bibliography, links, codeblocks],
 )
 
 if get(ENV, "CI", "false") == "true"
